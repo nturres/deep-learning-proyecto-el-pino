@@ -1,0 +1,31 @@
+# --- Archivos de Sistema y Entornos ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+venv/
+env/
+.env
+.DS_Store
+
+# --- DATOS (MUY IMPORTANTE: NO SUBIR) ---
+# Ignorar todos los CSV, Excel y archivos de datos
+*.csv
+*.xlsx
+*.xls
+data/
+
+# --- Modelos y Archivos Pesados ---
+*.h5
+.keras
+
+# --- Imágenes generadas (Opcional) ---
+# *.png
+# *.jpg
+
+# --- Logs y Archivos Temporales ---
+*.log
+
+# --- Otros ---
+clases/

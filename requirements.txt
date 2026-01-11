@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+imbalanced-learn
+pydot
+graphviz
+visualkeras
+jupyter
